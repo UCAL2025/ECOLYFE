@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ecolyfe — Spray ecológico repelente</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><defs>
+          <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#A5D6A7"/><stop offset="1" stop-color="#2E7D32"/></linearGradient>
+        </defs>
+        <rect width="64" height="64" rx="12" fill="url(#g)"/>
+        <path d="M20 40 C28 24, 44 24, 44 40 C36 36, 28 44, 20 40 Z" fill="#fff" opacity="0.9"/>
+        <circle cx="30" cy="30" r="3" fill="#fff"/>
+        </svg>
+        <h1>Ecolyfe</h1>
+      </div>
+      <nav class="nav">
+        <a href="#problema">Problema</a>
+        <a href="#solucion">Solución</a>
+        <a href="#impacto">Impacto</a>
+        <a href="#equipo">Equipo</a>
+        <a href="#contacto" class="cta">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-label="Hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h2>Un paso natural hacia una ciudad más limpia</h2>
+          <p>Spray ecológico repelente que aleja a los perros sin dañarlos y reduce la dispersión de basura en Manchay, Lima.</p>
+          <a href="#solucion" class="btn">Conoce nuestra solución</a>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <!-- Animated SVG scene: dog + trash + leaves -->
+          <svg viewBox="0 0 600 400" class="scene">
+            <!-- ground -->
+            <rect x="0" y="300" width="600" height="100" fill="#D7CCC8"/>
+            <!-- trash bag animate -->
+            <g class="trash">
+              <path d="M360 260 q20 -60 60 -20 q20 30 -10 60 q-50 40 -100 0 q-30 -20 -10 -58 q40 -40 60 18" fill="#444" />
+            </g>
+            <!-- dog (simple) -->
+            <g class="dog" transform="translate(90,210)">
+              <g class="dog-body">
+                <ellipse cx="0" cy="15" rx="40" ry="22" fill="#6B4F2F"/>
+                <circle cx="30" cy="-6" r="14" fill="#6B4F2F"/>
+                <circle cx="35" cy="-10" r="3" fill="#111"/>
+                <rect x="-8" y="-22" width="14" height="6" rx="3" fill="#6B4F2F" />
+                <!-- tail -->
+                <path d="M-40 0 q-12 -8 -20 2" stroke="#6B4F2F" stroke-width="6" stroke-linecap="round" fill="none"/>
+              </g>
+            </g>
+            <!-- floating leaves -->
+            <g class="leaf leaf1" transform="translate(420,80) rotate(-10)">
+              <path d="M0 0 q20 -20 40 0 q-20 20 -40 0" fill="#A5D6A7"/>
+            </g>
+            <g class="leaf leaf2" transform="translate(480,40) rotate(8)">
+              <path d="M0 0 q15 -15 30 0 q-15 15 -30 0" fill="#A5D6A7"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section id="problema" class="content-section" aria-labelledby="h-problema">
+      <div class="container">
+        <h3 id="h-problema">La problemática</h3>
+        <div class="card-grid">
+          <div class="card reveal">
+            <h4>Residuos esparcidos</h4>
+            <p>La ruptura de bolsas por perros callejeros genera desperdicio esparcido que contamina calles y parques.</p>
+          </div>
+          <div class="card reveal">
+            <h4>Proliferación de plagas</h4>
+            <p>Los restos atraen ratas, moscas y cucarachas, aumentando riesgos sanitarios para los vecinos.</p>
+          </div>
+          <div class="card reveal">
+            <h4>Impacto en la calidad de vida</h4>
+            <p>Malos olores y deterioro del espacio público afectan la salud y el bienestar de la comunidad.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="solucion" class="content-section alt" aria-labelledby="h-solucion">
+      <div class="container">
+        <h3 id="h-solucion">Nuestra solución</h3>
+        <div class="split">
+          <div class="reveal">
+            <h4>Spray ecológico repelente</h4>
+            <p>Formulado con ingredientes naturales y biodegradables que alejan a los perros sin dañarlos, disminuyendo la dispersión de basura.</p>
+            <ul class="ingredients">
+              <li>Extractos de cítricos</li>
+              <li>Aceites esenciales naturales</li>
+              <li>Alcohol vegetal</li>
+            </ul>
+          </div>
+          <div class="mockup reveal">
+            <div class="bottle">
+              <div class="label">
+                <strong>Ecolyfe</strong>
+                <span>Spray ecológico repelente</span>
+              </div>
+            </div>
+            <p class="caption">Producto pensado para uso domiciliario y comunitario — seguro, biodegradable y de bajo impacto.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="impacto" class="content-section" aria-labelledby="h-impacto">
+      <div class="container">
+        <h3 id="h-impacto">Impacto ambiental</h3>
+        <div class="impact-grid">
+          <div class="impact reveal">♻️ Reduce residuos en la vía pública</div>
+          <div class="impact reveal">🐾 Respeta la vida animal</div>
+          <div class="impact reveal">🌬️ Disminuye malos olores</div>
+          <div class="impact reveal">🌳 Fomenta hábitos ecológicos</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="equipo" class="content-section alt" aria-labelledby="h-equipo">
+      <div class="container">
+        <h3 id="h-equipo">Equipo del proyecto</h3>
+        <p class="reveal">Un grupo multidisciplinario comprometido con la limpieza urbana y la innovación ecológica. Estudiantes y profesionales de Manchay, Lima.</p>
+        <div class="team reveal">
+          <div class="member">
+            <div class="avatar">MS</div>
+            <p><strong>Miluska S.</strong><br/><small>Coordinadora</small></p>
+          </div>
+          <div class="member">
+            <div class="avatar">AJ</div>
+            <p><strong>Anggie J.</strong><br/><small>Comunicación</small></p>
+          </div>
+          <div class="member">
+            <div class="avatar">JR</div>
+            <p><strong>Juan R.</strong><br/><small>Desarrollo</small></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="content-section contact" aria-labelledby="h-contacto">
+      <div class="container">
+        <h3 id="h-contacto">Contacto</h3>
+        <p>¿Quieres colaborar o probar el producto? Escríbenos:</p>
+        <form class="contact-form" onsubmit="return submitForm();">
+          <label><span>Nombre</span><input type="text" id="name" required></label>
+          <label><span>Email</span><input type="email" id="email" required></label>
+          <label><span>Mensaje</span><textarea id="message" rows="4" required></textarea></label>
+          <button class="btn">Enviar</button>
+        </form>
+        <p class="small">Correo de contacto: <strong>contacto@ecolyfe.pe</strong></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Ecolyfe — Innovación natural para espacios limpios.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
